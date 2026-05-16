@@ -1,0 +1,7 @@
+{
+  "Home": {
+    "title": "@ctlsite/product",
+    "description": "Product site scaffold. Shared package: @ctlsite/shared",
+    "devHint": "pnpm dev -- product"
+  }
+}

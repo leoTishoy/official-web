@@ -1,0 +1,7 @@
+{
+  "Home": {
+    "title": "@ctlsite/product",
+    "description": "产品站脚手架；已接入共享包 @ctlsite/shared",
+    "devHint": "pnpm dev -- product"
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "nav": {
+    "Homepage": "Inicio",
+    "Core_Busines": "Servicios Principales",
+    "Platform_Benefits": "Ventajas de la Plataforma",
+    "Success_Cases": "Casos de Éxito",
+    "Contact_Us": "Contáctanos"
+  },
+  "Homepage": {
+    "ADTITI": "ADTITI",
+    "title": "Empresa de Marketing Integral para Marcas",
+    "description": "Especializados en gestión de KOL, publicidad internacional, SEO global y expansión de marcas en el extranjero, ofrecemos soluciones integrales de marketing digital para impulsar el crecimiento de marcas y creadores. Trabajamos junto a nuestros socios para construir un ecosistema digital global más abierto, eficiente y sostenible."
+  },
+  "History": {
+    "title": "Historia de ADTITI",
+    "list": [
+      {
+        "time": "2021.8",
+        "event": "Apertura de la oficina en Beijing",
+        "description": "Gestión de KOL, publicidad y expansión internacional",
+        "scale": "Equipo de 50 personas"
+      },
+      {
+        "time": "2022.9",
+        "event": "Establecimiento de la empresa local en Vietnam",
+        "description": "Gestión de KOL, publicidad y SEO",
+        "scale": "Equipo de 40 personas"
+      },
+      {
+        "time": "2022.9",
+        "event": "Establecimiento de la empresa local en Malasia",
+        "description": "Gestión de KOL y expansión internacional",
+        "scale": "Equipo de 40 personas"
+      },
+      {
+        "time": "2023.12",
+        "event": "Apertura de la oficina local en México",
+        "description": "Gestión de KOL, publicidad, SEO y expansión internacional",
+        "scale": "Equipo de 20 personas"
+      },
+      {
+        "time": "2025.8",
+        "event": "Apertura de la oficina en Shenzhen",
+        "description": "Gestión de KOL, publicidad, SEO y expansión internacional",
+        "scale": "Equipo de 15 personas"
+      }
+    ]
+  },
+  "CoreBusines": {
+    "title": "Nuestros Servicios",
+    "description": "Soluciones integrales de marketing global para impulsar el crecimiento digital de marcas y creadores",
+    "features": [
+      {
+        "title": "Centro Global de Influencers",
+        "en_title": "（KOL GLOBAL INFLUENCE CENTER）",
+        "description": "Contamos con una red global de influencers en América Latina, Europa, Asia y Oceanía, creando un ecosistema de marketing con alto impacto. Ayudamos a promover productos confiables y generar valor real para las audiencias.",
+        "icon": "center",
+        "steps": [
+          {
+            "title": "Colaboración con Influencers",
+            "description": "Recursos globales de medios\nModelo de comisiones competitivo"
+          },
+          {
+            "title": "Operación Transparente",
+            "description": "Monitoreo en tiempo real\nSoporte 24/7"
+          },
+          {
+            "title": "Crecimiento del Negocio",
+            "description": "Análisis de audiencia\nImpulso de engagement"
+          }
+        ]
+      },
+      {
+        "title": "Publicidad Internacional",
+        "en_title": "（Global Media Buying）",
+        "description": "Equipo especializado en campañas globales en plataformas como Facebook, Google y TikTok. Optimizamos estrategias basadas en datos y enfocadas en ROI para lograr crecimiento escalable.",
+        "icon": "media",
+        "steps": [
+          {
+            "title": "Estrategia Publicitaria"
+          },
+          {
+            "title": "Creatividad y Producción de Contenido"
+          },
+          {
+            "title": "Gestión de Cuentas Globales"
+          },
+          {
+            "title": "Optimización y Análisis de Datos"
+          }
+        ]
+      },
+      {
+        "title": "SEO Internacional",
+        "en_title": "（Global SEO & Organic Growth）",
+        "description": "Enfocados en el ecosistema de Google, ayudamos a marcas a lograr crecimiento orgánico sostenible en mercados internacionales mediante estrategias sistemáticas.",
+        "icon": "seo",
+        "steps": [
+          {
+            "title": "Investigación de Palabras Clave"
+          },
+          {
+            "title": "Estructura Web y Dominios"
+          },
+          {
+            "title": "Producción de Contenido"
+          },
+          {
+            "title": "Optimización y Monitoreo"
+          }
+        ]
+      },
+      {
+        "title": "Expansión Global y Localización",
+        "en_title": "（Worldwide Launch & Localization）",
+        "description": "Ofrecemos soluciones completas para la expansión internacional, incluyendo estrategia, ejecución local, canales y cumplimiento normativo.",
+        "icon": "local",
+        "steps": [
+          {
+            "title": "Localización de Pagos"
+          },
+          {
+            "title": "Localización de Contenido"
+          },
+          {
+            "title": "Atención al Cliente Local"
+          }
+        ]
+      }
+    ]
+  },
+  "Blogger": {
+    "title": "Nuestros Influencers",
+    "america": "Estados Unidos",
+    "mexico": "México",
+    "brazil": "Brasil",
+    "britain": "Reino Unido",
+    "france": "Francia",
+    "germany": "Alemania",
+    "turkey": "Turquía",
+    "india": "India",
+    "bengal": "Bangladesh",
+    "thailand": "Tailandia",
+    "vietnam": "Vietnam",
+    "australia": "Australia"
+  },
+  "Platform": {
+    "title": "Ventajas de la Plataforma",
+    "list": [
+      {
+        "title": "Alta Relación Calidad-Precio",
+        "description": "Nuestros costos son entre un 30% y un 50% más bajos que el promedio del mercado. Nos enfocamos en ofrecer un servicio profesional, estable y sostenible, priorizando relaciones a largo plazo con clientes de alto valor."
+      },
+      {
+        "title": "Capacidad de Servicio",
+        "description": "Contamos con un equipo altamente experimentado a nivel global, con talento especializado en la industria. Disponemos de recursos en América Latina, Europa, Asia y Oceanía. Hemos colaborado con más de 100,000 creadores y ofrecemos soporte rápido con respuesta en menos de 16 horas."
+      },
+      {
+        "title": "Sistema de Datos en Tiempo Real",
+        "description": "Nuestro sistema interno de BI permite analizar y recomendar influencers de manera precisa. Además, contamos con herramientas externas para monitorear el rendimiento de campañas, predecir resultados y analizar la competencia en tiempo real."
+      },
+      {
+        "title": "Ejecución y Operación Local",
+        "description": "Contamos con oficinas y equipos locales en México y Vietnam, incluyendo contenido, métodos de pago y creadores adaptados a cada mercado. Disponemos de un ecosistema maduro de recursos locales y canales de distribución."
+      }
+    ]
+  },
+  "Cases": {
+    "title": "Casos de Éxito",
+    "list": [
+      [
+        {
+          "name": "TEMU",
+          "description": "En nuestra colaboración con TEMU en el mercado mexicano, nos enfocamos en la co-creación de contenido con influencers locales. A través de contenido auténtico alineado con los hábitos de consumo locales, reforzamos el posicionamiento de 'alta relación calidad-precio'. Nuestro equipo trabajó estrechamente con los creadores en la planificación, producción y ritmo de publicación, logrando resultados destacados y fortaleciendo el reconocimiento de la marca en el mercado."
+        },
+        {
+          "name": "vivo",
+          "description": "En el lanzamiento de vivo en el mercado chileno, colaboramos con influencers de tecnología y estilo de vida para crear contenido de alta calidad. A través de escenarios reales de uso, destacamos las ventajas del producto en imagen, rendimiento y diseño, mejorando la percepción profesional y la confianza en la marca."
+        }
+      ],
+      [
+        {
+          "name": "OPPO",
+          "description": "En el mercado peruano, trabajamos con OPPO mediante la co-creación de contenido con influencers locales, enfocándonos en audiencias jóvenes. Adaptamos el contenido a las características del mercado para resaltar la funcionalidad y el valor del producto, logrando gran visibilidad y conexión con los usuarios."
+        },
+        {
+          "name": "NIKE",
+          "description": "En Vietnam, colaboramos con influencers de deporte y tendencias para crear contenido alineado con la identidad de NIKE. A través de creatividad estratégica, conectamos los valores de la marca con el estilo de vida local, fortaleciendo el reconocimiento y la afinidad del público."
+        }
+      ],
+      [
+        {
+          "name": "TIKTOK",
+          "description": "En el mercado latinoamericano, apoyamos a TikTok en la construcción de su ecosistema de creadores locales. A través de estrategias de contenido y operación continua, ayudamos a generar contenido atractivo que incrementa la participación y el crecimiento de usuarios en la región."
+        },
+        {
+          "name": "AIR",
+          "description": "En Reino Unido y Alemania, colaboramos con la marca de colchones Airland, enfocándonos en experiencias de descanso premium. A través de contenido auténtico y profesional, destacamos la calidad y confort del producto, fortaleciendo su posicionamiento como marca de alta gama."
+        }
+      ],
+      [
+        {
+          "name": "DERUCCI",
+          "description": "En Turquía, trabajamos con DERUCCI promoviendo el concepto de 'sueño saludable'. Colaboramos con influencers locales para crear contenido educativo y emocional, logrando aumentar el reconocimiento de la marca y su posicionamiento en el mercado."
+        },
+        {
+          "name": "QUANU",
+          "description": "En el mercado mexicano, colaboramos con QUANU enfocándonos en contenido local relacionado con el hogar y la vida familiar. A través de contenido cercano al estilo de vida local, mostramos sus ventajas en diseño, funcionalidad y precio, logrando atraer la atención del público objetivo."
+        }
+      ]
+    ]
+  },
+  "Partners": {
+    "title": "Marcas Asociadas"
+  },
+  "ContactUs": {
+    "title": "Contáctanos",
+    "description": "Si estás interesado en colaborar, no dudes en contactarnos.",
+    "forms": {
+      "company": "Empresa",
+      "position": "Cargo",
+      "name": "Nombre",
+      "phone": "Teléfono",
+      "wechat": "Email",
+      "budget": "Presupuesto",
+      "business": "Tipo de Servicio",
+      "message": "Mensaje",
+      "submit": "Enviar"
+    },
+    "successMessage": "Tu información ha sido enviada correctamente. Nos pondremos en contacto contigo pronto.",
+    "business": {
+      "KOL": "Gestión de KOL",
+      "Media Buying": "Publicidad Internacional",
+      "SEO": "SEO Internacional",
+      "Local Service": "Expansión Global"
+    }
+  },
+  "Footer": {
+    "brand": {
+      "title": "ADTITI · Empresa de Marketing Integral",
+      "description": "Soluciones avanzadas de marketing global para un ecosistema digital abierto y sostenible."
+    },
+    "coreBusiness": {
+      "title": "Servicios Principales",
+      "items": [
+        "Gestión de KOL",
+        "Publicidad Internacional",
+        "SEO Global",
+        "Expansión Internacional"
+      ]
+    },
+    "contact": {
+      "title": "Contáctanos",
+      "lines": [
+        "Nombre de la empresa:Mcm business tech-co",
+        "Dirección: Piso 7, #702, Blvd. Miguel de Cervantes Saavedra 251,\n Amp Granada, Miguel Hidalgo, 11520 Ciudad de México,\n CDMXEastern Сonsulting"
+      ]
+    },
+    "copyright": {
+      "title": "Copyright © 2026 Mcm business tech-co",
+      "description": "Todos los derechos reservados."
+    }
+  }
+}

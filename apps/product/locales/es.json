@@ -1,0 +1,7 @@
+{
+  "Home": {
+    "title": "@ctlsite/product",
+    "description": "Andamiaje del sitio de producto. Paquete compartido: @ctlsite/shared",
+    "devHint": "pnpm dev -- product"
+  }
+}

@@ -1,0 +1,30 @@
+.title {
+  font-size: 60px;
+  color: var(--text-primary);
+  font-weight: 400;
+  text-align: center;
+  letter-spacing: 0;
+}
+.title::after {
+  content: "";
+  display: block;
+  width: 144px;
+  height: 4px;
+  background: var(--color-primary);
+  margin: 20px auto 0 auto;
+  border-radius: 2px;
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 26px;
+    font-weight: 700;
+  }
+
+  .title::after {
+    width: 38px;
+    height: 2px;
+    margin: 20px auto 0 auto;
+    border-radius: 2px;
+  }
+}

@@ -1,0 +1,184 @@
+.languageSwitcher {
+  position: relative;
+  display: inline-block;
+  user-select: none;
+}
+
+.languageButton {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  background: transparent;
+  border: none;
+  min-width: 100px;
+  border-radius: 6px;
+  outline: none;
+}
+
+.languageButton:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.languageButton:focus-visible {
+  outline: 2px solid rgba(255, 255, 255, 0.3);
+  outline-offset: 2px;
+}
+
+.languageButton:active {
+  transform: scale(0.98);
+}
+
+.flagWrapper {
+  position: relative;
+  width: 32px;
+  height: 24px;
+  border-radius: 4px;
+  overflow: hidden;
+  flex-shrink: 0;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.languageLabel {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-primary);
+  letter-spacing: 0.025em;
+}
+
+.dropdownIcon {
+  color: var(--text-primary);
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  flex-shrink: 0;
+  opacity: 0.8;
+}
+
+.dropdownIcon.open {
+  transform: rotate(180deg);
+  opacity: 1;
+}
+
+.dropdown {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 50%;
+  width: 128px;
+  background: rgba(44, 44, 45, 0.98);
+  backdrop-filter: blur(12px);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 
+    0 4px 16px rgba(0, 0, 0, 0.4),
+    0 2px 4px rgba(0, 0, 0, 0.2),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.1);
+  z-index: 1000;
+  animation: slideDown 0.25s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+  transform-origin: top center;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateX(-50%) translateY(-8px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0) scale(1);
+  }
+}
+
+.dropdownItem {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  height: 43px;
+  padding: 0 12px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  position: relative;
+  outline: none;
+}
+
+.dropdownItem::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.03), transparent);
+  opacity: 0;
+  transition: opacity 0.15s ease;
+}
+
+.dropdownItem:hover::before {
+  opacity: 1;
+}
+
+.dropdownItem:hover {
+  background: rgba(65, 65, 66, 0.8);
+}
+
+.dropdownItem:focus-visible {
+  outline: 2px solid rgba(255, 255, 255, 0.3);
+  outline-offset: -2px;
+  z-index: 1;
+}
+
+.dropdownItem:active {
+  transform: scale(0.98);
+}
+
+.dropdownItem.active {
+  background: rgba(65, 65, 66, 0.9);
+  font-weight: 600;
+}
+
+.dropdownItem .flagWrapper {
+  width: 28px;
+  height: 19px;
+}
+
+.dropdownItem .languageLabel {
+  font-size: 14px;
+  display: inline-block;
+}
+
+/* 移动端样式 */
+@media (max-width: 768px) {
+  .languageButton {
+    min-width: 80px;
+    padding: 6px 10px;
+    gap: 6px;
+  }
+
+  .flagWrapper {
+    width: 24px;
+    height: 18px;
+  }
+
+  .languageLabel {
+    font-size: 13px;
+  }
+
+  .dropdown {
+    width: 112px;
+  }
+
+  .dropdownItem {
+    height: 40px;
+    padding: 0 10px;
+  }
+
+  .dropdownItem .flagWrapper {
+    width: 24px;
+    height: 18px;
+  }
+
+  .dropdownItem .languageLabel {
+    font-size: 13px;
+  }
+}

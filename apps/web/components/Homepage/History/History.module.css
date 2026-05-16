@@ -1,0 +1,135 @@
+.container {
+  position: relative;
+  width: 100%;
+  height: 1202px;
+}
+
+.bg {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 0;
+  background: url("/assets/history_bg.png") no-repeat center;
+  background-size: contain;
+}
+
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 49px;
+  width: 1280px;
+  margin: 100px auto 0;
+  position: relative;
+  z-index: 1;
+}
+
+.item {
+  width: 394px;
+  height: 261px;
+  background-color: var(--bg-color);
+  position: relative;
+  padding: 16px 24px;
+  border-radius: 16px;
+  overflow: hidden;
+}
+.item .bg {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-image: url("/assets/history_item_bg.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.highItem {
+  height: 297px;
+}
+
+.time {
+  position: relative;
+  font-size: 30px;
+  font-weight: 700;
+  font-style: bold;
+  line-height: 1.4;
+  letter-spacing: 0;
+  color: var(--color-primary);
+}
+.event {
+  position: relative;
+  font-weight: 900;
+  font-style: Heavy;
+  font-size: 24px;
+  line-height: 1.4;
+  margin: 10px 0;
+}
+.description,
+.scale {
+  position: relative;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: 0;
+  color: var(--text-secondary);
+  margin: 10px 0;
+}
+
+@media (max-width: 768px) {
+  .container {
+    height: auto;
+    padding: 0 10px;
+  }
+  .list {
+    width: 100%;
+    gap: 16px;
+    margin: 0 auto;
+    padding: 0 16px;
+    overflow-x: scroll;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 30px 10px 20px;
+  }
+  .item {
+    flex: 0 0 auto;
+    width: 231px;
+    height: 124px;
+    border-radius: 12px;
+    padding: 10px 12px;
+  }
+
+  .highItem {
+    height: 178px;
+  }
+
+  .item .bg {
+    background-image: url("/assets/history_item_m_bg.png");
+  }
+
+  .time {
+    font-size: 12px;
+    font-weight: 700;
+    font-style: bold;
+    line-height: 1.4;
+  }
+
+  .event {
+    font-size: 14px;
+    font-weight: 900;
+    font-style: Heavy;
+    line-height: 1.4;
+    margin: 5px 0 8px;
+  }
+  .description,
+  .scale {
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1.4;
+    margin: 4px 0;
+  }
+}

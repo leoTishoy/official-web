@@ -1,0 +1,260 @@
+{
+  "nav": {
+    "Homepage": "Homepage",
+    "Core_Busines": "Core Busines",
+    "Platform_Benefits": "Platform Benefits",
+    "Success_Cases": "Success Cases",
+    "Contact_Us": "Contact Us"
+  },
+  "Homepage": {
+    "ADTITI": "ADTITI",
+    "title": "Full-Link Brand Marketing Company",
+    "description": "We focus on KOL ecosystem operations, international advertising, global SEO,\nand global expansion, and are committed to providing brands and creators with\nleading full-chain brand marketing solutions, working with partners to build a\nmore open, efficient, and sustainable global digital ecosystem."
+  },
+  "History": {
+    "title": "ADTITI Development History",
+    "list": [
+      {
+        "time": "2021.8",
+        "event": "Beijing Business Unit Established",
+        "description": "KOL Ecosystem Operations Platform, Global Media Buying, Worldwide Launch & Localization",
+        "scale": "Team of 50 people"
+      },
+      {
+        "time": "2022.9",
+        "event": "Vietnam Local Company",
+        "description": "KOL Ecosystem Operations Platform, Global Media Buying, Global SEO & Organic Growth",
+        "scale": "Team of 40 people"
+      },
+      {
+        "time": "2022.9",
+        "event": "Malaysia Local Company ",
+        "description": "KOL Ecosystem Operations Platform, Worldwide Launch & Localization",
+        "scale": "Team of 40 people"
+      },
+      {
+        "time": "2023.12",
+        "event": "Mexico Local Company ",
+        "description": "KOL Ecosystem Operations Platform, Global Media Buying, Worldwide Launch & Localization, Global SEO & Organic Growth",
+        "scale": "Team of 20 people"
+      },
+      {
+        "time": "2025.8",
+        "event": "Shenzhen Business Unit Established",
+        "description": "KOL Ecosystem Operations Platform, Global Media Buying, Global SEO & Organic Growth, Worldwide Launch & Localization",
+        "scale": "Team of 15 people"
+      }
+    ]
+  },
+  "CoreBusines": {
+    "title": "Our Business",
+    "description": "End-to-End Global Brand Marketing Solutions for Brands and Creators",
+    "features": [
+      {
+        "title": "KOL GLOBAL\nINFLUENCE CENTER",
+        "description": "We are a globally leading digital marketing team with KOL resources spanning South America, Latin\nAmerica, Europe, Asia, and Oceania. We have built a highly penetrative global KOL marketing\necosystem, empowering creators to promote high-credibility products while delivering truly valuable\nearning opportunities to their audiences.",
+        "icon": "center",
+        "steps": [
+          {
+            "title": "KOL Partnerships",
+            "description": "Global media resources\nhigh-revenue sharing models"
+          },
+          {
+            "title": "Transparent Operations",
+            "description": "Real-time data monitoring\n7×24 operational support "
+          },
+          {
+            "title": "Business Growth",
+            "description": "Professional audience analysis\nfan interaction growth "
+          }
+        ]
+      },
+      {
+        "title": "Global Media\nBuying",
+        "description": "Our professional international media buying team operates across global markets, delivering end-to-end advertising services on major platforms including Facebook, Google, and TikTok. With ROI as the core focus, we leverage data-driven decisions to build efficient and scalable global advertising growth systems.",
+        "icon": "media",
+        "steps": [
+          {
+            "title": "Advertising strategy development"
+          },
+          {
+            "title": "Creative content & asset production"
+          },
+          {
+            "title": "Cross-border account management"
+          },
+          {
+            "title": "Campaign optimization & performance analytics"
+          }
+        ]
+      },
+      {
+        "title": "Global SEO &\nOrganic Growth",
+        "description": "With a global perspective and deep expertise in the Google search ecosystem, we help brands achieve long-term organic traffic growth in international markets through systematic SEO strategies. We focus on South America, Latin America, Europe, Asia, and Oceania, with proven success across industries including beauty, automotive, healthcare, and gaming.",
+        "icon": "seo",
+        "steps": [
+          {
+            "title": "Keyword research & international market analysis"
+          },
+          {
+            "title": "Website development & domain strategy"
+          },
+          {
+            "title": "Content creation & authority building"
+          },
+          {
+            "title": "Ranking optimization & continuous growth monitoring"
+          }
+        ]
+      },
+      {
+        "title": "Worldwide Launch &\n Localization",
+        "description": "We empower businesses to expand globally through full-chain localization solutions. Leveraging extensive international operational experience, we provide one-stop global expansion services covering strategy planning, market execution, channel promotion, and compliance support.",
+        "icon": "local",
+        "steps": [
+          {
+            "title": "Localized payment systems"
+          },
+          {
+            "title": "Language & content localization"
+          },
+          {
+            "title": "Localized customer support systems"
+          }
+        ]
+      }
+    ]
+  },
+  "Blogger": {
+    "title": "Our Creator Network",
+    "america": "America",
+    "mexico": "Mexico",
+    "brazil": "Brazil",
+    "britain": "Britain",
+    "france": "France",
+    "germany": "Germany",
+    "turkey": "Turkey",
+    "india": "India",
+    "bengal": "Bengal",
+    "thailand": "Thailand",
+    "vietnam": "Vietnam",
+    "australia": "Australia"
+  },
+  "Platform": {
+    "title": "Platform Advantages",
+    "list": [
+      {
+        "title": "Unmatched Cost Efficiency",
+        "description": "Our overall pricing is 30%-50% lower than the industry average, with a core focus on serving the top 10% of high-quality clients in the industry.\nWe deliver professional, stable, and sustainable services—doing things right and building long-term partnerships."
+      },
+      {
+        "title": "Service Capabilities",
+        "description": "Talent: Experienced professionals from Shenzhen and worldwide\nResources: Global coverage across South America, Latin America, Europe, Asia, and Oceania\nCreators: 100,000+ collaborators, 16-hour rapid response, 100% demand feedback"
+      },
+      {
+        "title": "Data-Driven Systems",
+        "description": "Internal BI System: Creator resource analysis & recommendations\nExternal Data Tracking System: Monitor creator campaign performance, expected outcomes, and competitor activity"
+      },
+      {
+        "title": "Localized Market Execution",
+        "description": "Localized Market Execution\nLocal companies established in Mexico and Vietnam\nLocal teams · Local content · Local payments · Local creators\nA mature and scalable creator & channel resource pool"
+      }
+    ]
+  },
+  "Cases": {
+    "title": "Success Stories",
+    "list": [
+      [
+        {
+          "name": "TEMU",
+          "description": "We partnered with TEMU in Mexico to co-create content with local creators, highlighting products in ways that resonate with local consumer habits and reinforcing the platform's high cost-performance image.\nOur team guided creators across content planning, filming, and posting, ensuring engaging material aligned with Mexican consumer psychology.\nThe content delivered strong audience engagement and became a key asset for TEMU's local marketing, helping the brand quickly build awareness and user recognition."
+        },
+        {
+          "name": "vivo",
+          "description": "We partnered with Vivo in Chile to co-create content with local tech and lifestyle creators, emphasizing product strengths and brand image.\nThrough systematic planning and authentic usage scenarios, we highlighted Vivo's advantages in imaging, performance, and design. The content achieved high brand recognition and boosted Vivo's professional image and trust in the Chilean market, becoming a key part of its local marketing strategy."
+        }
+      ],
+      [
+        {
+          "name": "OPPO",
+          "description": "n our market entry collaboration with OPPO in Peru, we focused on creator co-created content to precisely engage younger audiences.\nOur team worked closely with local creators, tailoring content concepts and messaging to the Peruvian market, highlighting OPPO's practical features and strong value-for-money advantages.\nThe content achieved strong distribution across local platforms, increasing product exposure and helping OPPO build deeper emotional connections with local users more efficiently."
+        },
+        {
+          "name": "NIKE",
+          "description": "In our brand communication partnership with NIKE in Vietnam, we focused on content co-creation, collaborating with local sports and street-style creators to produce highly relevant brand content.\nThrough carefully planned creative storytelling, we connected NIKE's athletic spirit and product philosophy with the lifestyle of Vietnam's younger audience. The content effectively communicated brand values, strengthened audience affinity with NIKE, and became a key content asset in its local market communications."
+        }
+      ],
+      [
+        {
+          "name": "TIKTOK",
+          "description": "In our content partnership with TikTok across the Latin American market, we focused on building a strong local creator ecosystem and co-creating highly localized content with creators.\nThrough systematic content planning and ongoing operations, we helped creators produce high-quality content aligned with platform dynamics, driving user participation and engagement. This content effectively supported user growth and ecosystem development for TikTok in Latin America, becoming a key pillar of its localized operations."
+        },
+        {
+          "name": "AIR",
+          "description": "We partnered with Aland Mattress to co-create content with local home and lifestyle creators, highlighting premium sleep experiences and brand professionalism.\nThrough authentic usage scenarios and expert perspectives, the content showcased Aland's strengths in comfort, craftsmanship, and quality, helping establish a trusted high-end brand image in the European market."
+        }
+      ],
+      [
+        {
+          "name": "DERUCCI",
+          "description": "In our collaboration with DeRUCCI in Turkey, we centered content creation around the concept of healthy sleep, working with local creators to produce educational and emotionally resonant content.\nBy connecting DeRUCCI's sleep technology and brand philosophy with local consumers' pursuit of quality living, the content delivered stable performance, increased brand awareness, and laid a solid foundation for continued growth in the Turkish market."
+        },
+        {
+          "name": "QUANU",
+          "description": "In our collaboration with QuanU Home in Mexico, we focused on localized content co-creation centered on family living scenarios and complete home solutions.\nWorking closely with local creators, our team showcased QuanU Home's strengths in design, functionality, and value-for-money, aligned with Mexican family lifestyles. The content successfully attracted target audiences and helped build a clear and approachable brand image in the local market."
+        }
+      ]
+    ]
+  },
+  "Partners": {
+    "title": "Partner Brands"
+  },
+  "ContactUs": {
+    "title": "Contact Us",
+    "description": "For any business collaboration opportunities, contact us today!",
+    "forms": {
+      "company": "Company",
+      "position": "Position",
+      "name": "Name",
+      "phone": "Contact Number",
+      "wechat": "Email",
+      "budget": "Budget",
+      "business": "Business Inquiry",
+      "message": "Request Details",
+      "submit": "Submit"
+    },
+    "successMessage": "Your information has been submitted. We'll contact you soon.",
+    "business": {
+      "KOL": "KOL Ecosystem Operations Platform",
+      "Media Buying": "Global Media Buying",
+      "SEO": "Global SEO & Organic Growth",
+      "Local Service": "Worldwide Launch & Localization"
+    }
+  },
+  "Footer": {
+    "brand": {
+      "title": "ADTITI · Full-Funnel Brand Marketing Agency",
+      "description": "A leading end-to-end brand marketing solution, building an open, efficient, and sustainable global digital ecosystem."
+    },
+    "coreBusiness": {
+      "title": "Core Businesses",
+      "items": [
+        "KOL Ecosystem Operations",
+        "Global Media Buying",
+        "Global SEO & Organic Growth",
+        "Worldwide Launch & Localization"
+      ]
+    },
+    "contact": {
+      "title": "Contact Us",
+      "lines": [
+        "Company Name：Shenzhen Bi'an Tongchuang Media Co., Ltd.",
+        "Company Address:Room 1009-2, Qiancheng Commercial Center,No. 5\nHaicheng Road, Mabu Community, Xiang Street, Bao'an West District, \nShenzhen, China"
+      ]
+    },
+    "copyright": {
+      "title": " Copyright © 2025 深圳彼岸同创传媒有限公司. 保留所有权利",
+      "description": "粤ICP备2026003479号-1"
+    }
+  }
+}

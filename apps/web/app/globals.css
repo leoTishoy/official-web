@@ -1,0 +1,84 @@
+/* CSS 变量定义 */
+:root {
+  /* 颜色系统 */
+  --color-primary: #e42131;
+  --color-secondary: #9333ea;
+
+  /* 背景色 */
+  --bg-color: #000000;
+
+  /* 文字色 */
+  --text-primary: #ffffff;
+  --text-secondary: #ccc;
+
+  /* 边框色 */
+  --border-gray: #e5e7eb;
+  --border-gray-dark: #d1d5db;
+
+  /* 字体 */
+  --font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto",
+    "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
+    sans-serif;
+
+  /* 过渡 */
+  --transition-fast: 150ms ease-in-out;
+  --transition-base: 300ms ease-in-out;
+  --transition-slow: 500ms ease-in-out;
+
+  /* Z-index */
+  --z-dropdown: 1000;
+  --z-sticky: 1020;
+  --z-fixed: 1030;
+  --z-modal: 1040;
+  --z-popover: 1050;
+  --z-tooltip: 1060;
+}
+
+/* CSS 重置 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Source Han Sans CN", "Noto Sans CJK SC", "PingFang SC",
+    "Microsoft YaHei", sans-serif;
+}
+
+html {
+  position: relative;
+  width: 100%;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  position: relative;
+  width: 100%;
+  font-family: var(--font-family);
+  color: var(--text-primary);
+  background: var(--bg-color);
+  overflow-x: hidden;
+}
+
+/* 容器 */
+.container {
+  width: 100%;
+}
+
+/* 滚动条 */
+::-webkit-scrollbar {
+  width: 100%;
+  height: 3px;
+}
+/* 滚动条轨道 */
+::-webkit-scrollbar-track {
+  width: 100%;
+  height: 3px;
+  border-radius: 6px;
+  background-color: #241414;
+}
+::-webkit-scrollbar-thumb {
+  width: 66px;
+  height: 3px;
+  border-radius: 6px;
+  background-color: var(--color-primary);
+}

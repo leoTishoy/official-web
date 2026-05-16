@@ -1,0 +1,16 @@
+{
+  "name": "official-web-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/workspace.cjs dev",
+    "build": "node scripts/workspace.cjs build",
+    "start": "node scripts/workspace.cjs start",
+    "lint": "node scripts/workspace.cjs lint",
+    "docker:build": "node scripts/workspace.cjs docker",
+    "ci": "pnpm install --frozen-lockfile && node scripts/workspace.cjs build all"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

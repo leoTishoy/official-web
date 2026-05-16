@@ -1,0 +1,123 @@
+.field {
+  display: flex;
+  gap: 16px;
+}
+
+.fieldTop {
+  flex-direction: column;
+}
+
+.labelRow {
+  height: 42px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 16px;
+  line-height: 1;
+  color: var(--text-primary);
+}
+
+.controlWrap {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.requiredMark {
+  color: var(--color-primary);
+}
+
+.error {
+  min-height: 18px;
+  font-size: 12px;
+  line-height: 18px;
+  color: var(--color-primary);
+}
+
+.radioGroup {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 26px;
+}
+
+.radioItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  user-select: none;
+  color: var(--text-primary);
+}
+
+.radio {
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  background: transparent;
+  display: inline-block;
+  position: relative;
+}
+
+.radio:checked {
+  border-color: var(--text-primary);
+}
+
+.radio:checked::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: var(--color-primary);
+}
+
+@media (max-width: 768px) {
+  .field {
+    gap: 0;
+  }
+  .labelRow {
+    font-size: 14px;
+    font-weight: 700;
+    margin: 20px 0 12px;
+  }
+
+  .radioGroup {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 24px;
+    row-gap: 16px;
+    align-items: start;
+  }
+
+  .radioItem {
+    align-items: flex-start;
+    line-height: 1.2;
+  }
+
+  .radioItem span {
+    font-size: 13px; 
+  }
+
+  .radio {
+    flex: 0 0 auto;
+    width: 14px;
+    height: 14px;
+  }
+
+  .radio:checked::after {
+    width: 10px;
+    height: 10px;
+  }
+
+  .error {
+    display: none;
+  }
+}
