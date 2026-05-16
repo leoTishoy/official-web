@@ -35,7 +35,7 @@ function usage(msg) {
   pnpm dev -- product
   pnpm build
   pnpm build -- web
-  pnpm docker:build -- web kolsite-web:v1
+  pnpm docker:build -- web ctlsite-web:v1
 `);
   process.exit(1);
 }
@@ -94,7 +94,7 @@ function dockerBuild(app, tag) {
     product: { pkg: "@ctlsite/product", dir: "product" },
   };
   const { pkg, dir } = map[app];
-  const imageTag = tag && tag.length > 0 ? tag : `kolsite-${app}:latest`;
+  const imageTag = tag && tag.length > 0 ? tag : `ctlsite-${app}:latest`;
   const r = spawnSync(
     "docker",
     [

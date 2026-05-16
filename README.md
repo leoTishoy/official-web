@@ -187,7 +187,7 @@ pnpm docker:build -- web my-registry/ctlsite-web:v1
 docker build \
   --build-arg APP_PKG=@ctlsite/web \
   --build-arg APP_DIR=web \
-  -t kolsite-web:latest \
+  -t ctlsite-web:latest \
   .
 ```
 

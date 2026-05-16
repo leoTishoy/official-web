@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 # 多应用镜像：构建时用 APP_PKG / APP_DIR 指定 workspace 包与目录名
-# 例：docker build --build-arg APP_PKG=@ctlsite/web --build-arg APP_DIR=web -t kolsite-web .
+# 例：docker build --build-arg APP_PKG=@ctlsite/web --build-arg APP_DIR=web -t ctlsite-web .
 
 FROM node:20-alpine AS base
 WORKDIR /app
