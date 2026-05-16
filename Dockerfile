@@ -5,8 +5,11 @@
 FROM node:20-alpine AS base
 WORKDIR /app
 ENV NEXT_TELEMETRY_DISABLED=1
+# lockfile v6 对应 pnpm 9；勿用 corepack 默认拉取的 pnpm 11（需 Node 22+，在 Node 20 会报 node:sqlite 等错误）
+ARG PNPM_VERSION=9.15.4
 
 FROM base AS deps
+ARG PNPM_VERSION=9.15.4
 RUN apk add --no-cache libc6-compat
 COPY .npmrc pnpm-workspace.yaml package.json pnpm-lock.yaml ./
 COPY apps/web/package.json ./apps/web/
@@ -14,16 +17,17 @@ COPY apps/product/package.json ./apps/product/
 COPY packages/shared/package.json ./packages/shared/
 COPY packages/ui/package.json ./packages/ui/
 COPY packages/i18n/package.json ./packages/i18n/
-RUN corepack enable && pnpm install --frozen-lockfile
+RUN corepack enable && corepack prepare pnpm@${PNPM_VERSION} --activate && pnpm install --frozen-lockfile
 
 FROM base AS builder
+ARG PNPM_VERSION=9.15.4
 ARG APP_PKG=@ctlsite/web
 WORKDIR /app
 COPY --from=deps /app/node_modules ./node_modules
 COPY .npmrc pnpm-workspace.yaml package.json pnpm-lock.yaml ./
 COPY apps ./apps
 COPY packages ./packages
-RUN corepack enable && pnpm --filter "${APP_PKG}" run build
+RUN corepack enable && corepack prepare pnpm@${PNPM_VERSION} --activate && pnpm --filter "${APP_PKG}" run build
 
 FROM node:20-alpine AS runner
 WORKDIR /app
